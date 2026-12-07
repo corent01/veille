@@ -2,6 +2,11 @@
 
 Listes complètes des articles, du plus récent au plus ancien (3 derniers jours).
 
+## 2026-12-07 03:38 UTC · Essence Portugal (2)
+
+- [Combustíveis mais caros: a procura de carros elétricos está a aumentar?](https://news.google.com/rss/articles/CBMixwFBVV95cUxNOWhBZFF6WU1ZbGlpbmNDXzRyZ0xRWHJpLW9hTmRIVE90cDRzekFfd2FWUHRuMUhSU1Nqb1RRamNmNzZ0TG9IOGdNbFFGb1JkV1cwakg2VWhtYUxaQm45blVlVGFSRjJQaHg3MTJRT2ppbUZET2YxbEVDcmE3T3haWlkybXd3RzJrZjRNN1RoZzlEZmpiUERJZlFQbEUxNzItNWpRX3NUQV96c0pvY1pUSUNKdkRYeGg4bEk2ci1PWjNDT1pMVks0?oc=5) (SIC Notícias)
+- [O mesmo carro é 850 euros mais caro em Castelo Branco do que em Lisboa](https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtSmMzVWUxeUpkNFhpeDNNVnJ0SzFKNXlrNGl5VGNMSEdkSnRRUDlXNWlsbVVza3cxbjBrWFAxM1czYkVjT2tMSW1iaFJJWUpfUXRKcVlrQU8?oc=5) (ZAP Notícias)
+
 ## 2026-12-06 21:59 UTC · Essence Portugal (4)
 
 - [Gasóleo sobe 1,5 cêntimos e gasolina quatro cêntimos na próxima semana](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXdmTW1PM2lfMUV4TTVaS1BNNkNhLWF6WXdZbTBwSEFOdUZRblJhRk42d3V4d3JFNG00OVliQldJX0tEZVlFa2RVNTRfYktkd2MwenQzVDVxaWJmRTNxYmtQbzQxc2dVcmRUbVY3NXFabXBUQnVhRFdXWFdSNHJJS283TEd0LXV1TmFlVHZ4WmNmM2hWUUhNeGRGcWE4eFNhM1k5dTdHb2pGYkNCbVlwcmppaXdaZw?oc=5) (24 Notícias)
