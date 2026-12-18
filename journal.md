@@ -2,6 +2,18 @@
 
 Listes complètes des articles, du plus récent au plus ancien (3 derniers jours).
 
+## 2026-12-18 00:48 UTC · Essence Portugal (2)
+
+- [Por que as tarifas de ônibus demoram a diminuir na mesma proporção que o aumento dos preços dos combustíveis?](https://news.google.com/rss/articles/CBMiggFBVV95cUxQMGZnZU14bVgza0FPVHdSdDdNZkVMcHhwemF4NmpPYmVzXy1JTGJJamhuQlNuTUctdWt6SnMxeHlIbUUwU3B6VXAtc3ZvT21rb3EyMEluVU50S19HbVkyQ0k0c1kzSmxWZU5qN0kzWDZ6cEI0ZFE1aXBNaHpCRTRId1p3?oc=5) (Vietnam.vn)
+- [Preço da gasolina cai, etanol sobe e diesel recua nos postos](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRl9BV1Y3Y1pNcTJSM2ZVeUdOaDFnZUFtclFuQVlTZHZlRWZhRjZlMUJoamQwM05EN3FibEFFS2hySmhNbEdmQk1ndVNrVGdtZTgyeDFoTlZ1aEY2OVlEcGZHLWVkTWlUOF9lM1l4RkRXc2twRS1JcmJSVHdBcnplTGlNUFJKOGY0S29LcnhEVFRYRTlnQ3NjdlZQWE1YVnlUTkE?oc=5) (Terra Brasil Notícias)
+
+## 2026-12-18 00:48 UTC · Économie : presse (4)
+
+- [1987 en Bourse : Louvre, Greenspan et krach d’octobre](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zZ1ZtYnJlbnp3YnJ2by1mOFlNU05Qa2lUWjJQa191OEZRbEY3LTZHTGk0QkhBaXFObFpCNEVDeVpsdWhNRmRhQ2JBaXB2dzRTQ2lHZEhERVpGZDFFZ2pySnBBOWFfZw?oc=5) (Andlil)
+- [Milei défend à Miami la croissance de l’Argentine malgré les données de récession technique](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ3dUdG9nRUVvNGc0eXFDRnA3T0kxamZxa0lzOW1RTkc0WVlaOFY2ZVlDS1hpMW9OTjJrc3pNcnJTTmppZF81NE5VNWRuM2wyOUI1M1BVWXBzdzRDM2VmYXBzUTFtR3RyY1RJRXFHNzViZ1RJYmx3NVZTWEZndFdva1JCSmY2WFJFeGJ0eHMxNTg4TmpvUWE3MzEzMENTQW9KT29fSUZMS1lGREFRa2R2ZE1NZWw3cl80Q3Q3SkpSY2g2YnlQcjNPcHdTNkNuUjDSAdQBQVVfeXFMTlo5TjBCQUxLRTZmdk44SnpSNEZESDlaQVdrUkdyTDVEMC1QXzhPcUU2MXBBZmxfbzhyQlIxd3dwMzBmUkV3dEVLRE12RTdXLUZ1ZlNkczBIam9rQlVOd1FQSE5pR3dleGxhUFpoM2FoM2l0T3JZUW5mOW5MbmNQblJ6UzhUZmE2bFdHMFJ3cUE2cHRJeERVeF80RlpVSnUzeVpGWnpubHRwVEtiMFBlaVFsbXk0NG5FQWI3dVNHUnZwRW9DWEkzOUFaNVpLa2RRZkFoOXo?oc=5) (Demócrata)
+- [2008 en Bourse : Lehman, AIG, pétrole record et krach](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1RURIT2otTXNiYXNNOHhLRzNLUTJXVVFwd01fTzM0MUxGWjBScjRSelAxUlpWZU9Ua1hDLVdObWEyOEpIbEVPZkhkSlN3RWxJcWJILW0tZnNDeEVySG1jSU5VVkhsdw?oc=5) (Andlil)
+- [Selon une étude de Traders Union, les investisseurs redoutent un krach boursier en 2027](https://news.google.com/rss/articles/CBMilAFBVV95cUxQemp2YklGdk9OQXY4SzdXZ3ZUcjVMVG9pUmZvY0p3amtUcGp4QnA2eTRUdGJva2ZKZ2pQSDkxS1BVdDlMQTJIcHlfLURnalZydU9LNXlaTWRaUXdwZjhDMThOTE5xOWsyWWZ3akE3TDZpWnI3T3A5b2d6UWJKZmpMWDJIU2c0U3JzbEgza1FPcnVxX25n?oc=5) (Traders Union)
+
 ## 2026-12-17 20:40 UTC · Alertes systémiques : presse (8)
 
 - [Bonus des banquiers : après la City, l'Europe prête à lever le plafonnement hérité de la crise financière](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTVZaUTJjWENzSExaWktUSEFnd051NkpGbEd0NjBpbG1fOGNTMnJoam1fYU5RVzh2THZ5bGZweV80NzNvVjRGOHRYanJaVUJITXhQRGNEVlpNN25xazdxaU1wQlVvaTFJX1k1RG1uclNRSldWNjRSalNlcGR2TFYydElTRUhDb3RidU1nYUN3ZXNaSmdsRGhydUhTZEdycDF4bGpSVHRsQlFPZFRseWoyZDAzNlVTQ2swT3ctS191Z1ZDcEUzV01Lb0RJOVZrem5tRXhuTXQ1M0NNb2JZUVFsM1BPT2dQLWh1cElHc0tpMk45NTZ6X19Kc0J5NA?oc=5) (Les Echos)
