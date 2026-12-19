@@ -2,6 +2,13 @@
 
 Listes complètes des articles, du plus récent au plus ancien (3 derniers jours).
 
+## 2026-12-19 08:14 UTC · Météo extrême Portugal (4)
+
+- [Mau tempo no fim de semana. Aviso vermelho por causa da agitação marítima](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTTZBR2l2SGZNaEVPaDFIN1liRHZUZzg0WFdlN2ZqQVVQc1JDZENlUm5qOEdhYTFLTU9HcG5kSlNNekJaS0dScTZRM3h6LTBUaVBXcVBaMFRXc01DZW16aGdMY21DNFBDYy1RRDNDUDFERDUyQnpDWTF3d1hON0dCTUU3TTJHUVVLa1JrV190NGxWYlh2bkFmNkd5MmNyODUxXzc4UmR3ZHVPZ2c0R1ZiV2dZZkQ?oc=5) (RTP)
+- [Depressão Diane coloca Madeira sob aviso laranja para agitação marítima no domingo (vídeo)](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGFMWDItTTNiSURhTzY5ZHlxOWI2UERvMUpNX1VPN0NDZm4taVlnenhOVzN6WThNcW9pcU9ic3N3R1VnU0YtQ21kWllVWUlOd1ExdzhYQjhTbmJMRDRZUW9jdkEteFBYaW1GbGFFRlJ1WTVic2hjQWpLV2l6U0htcFFLUlFIRUdPdFU2STdXenRrMzFOcldPVW92UVhaS1N2X0hfLU5QRGoyU21TZ3BtaHFFd1VoajJKRC10SHQyRQ?oc=5) (RTP Madeira)
+- [Nove aldeias evacuadas e cerca de 2.500 hectares ardidos desde quinta-feira](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWVREdTMzNlI4V3FqSGItYlVVMTBabEJ0OVJjcXVySEhaMjN0SVRBTE1Vd0RvRlIwZ2IyMEpCMGdfM196akZmSVo1a0R6dXJrQ0QxMjhpZi1iQUwtZlc0bUVHX0JVd215U0Z6NHhTelQ0QlZZUUhpQVo1b3VJeFhIaW9aS3BKa20xLU5wcWhKZXVTekpEQWxjVE9HLU9MSkpfejhwcGJXZ3I3S2M2czZkOHRVZEc1a2xx?oc=5) (RTP)
+- [Depressão Diane traz até 70 litros de chuva por metro quadrado e vento a 95 km/h: Algarve entra hoje em aviso vermelho](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbVB3Zkd2bU1kdklTckI1UWotNWpBZGduMzA4LU8zUkE4RXRLd090d2J3QWhjRFExN0pCUVI4X2dTWS1ELTZINTlpYlJNaV9GcEh3X0dtRnAtaU96MEpRaUJ2WDV0ZnBXVUdUWkxvMEtxNS0wZ0Q0WjN1LXFUR1hPQmZ0UnF2alI5anplcktBWUxXVVQySkNpUnZtMTJoY1g5ajhjdElsYVJWQkJUel80VUsxZnh4SUpJRUpIWWhhT0JheGdadl8yX2ZERU1ZNFkwTUlqa0loYlVmUnA3aTc1eFdtTHlkZw?oc=5) (Postal do Algarve)
+
 ## 2026-12-19 02:20 UTC · Essence Portugal (7)
 
 - [Preços dos combustíveis hoje, 19 de dezembro de 2026: Os preços mundiais do petróleo continuam a subir ligeiramente.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmVQM2UzRFNkTkdsWGl3aWs5M0pNaGY5VDJxUDN2WEphcVI2X2lyaTFZb3ozZjVuUWNoTXJodHlPT3FEdGtzUjlUWV91clNwQkNBQmpCNi05bXd5eEs5RlBwYmN2amg2MjhhX0d0dC1qaDRranpzQmI4ZXhiR01VZWloVXdST2JtZnNXSjNEVWxoQmpGaVdr?oc=5) (Vietnam.vn)
