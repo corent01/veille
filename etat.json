@@ -1,17 +1,17 @@
 {
  "dernier_battement": "2026-12-17T08:37:26+00:00",
- "dernier_passage": "2026-12-20",
+ "dernier_passage": "2026-12-21",
  "erreurs": {
   "Alertes systémiques : presse": 0,
   "Blague et anecdote du jour": 0,
-  "Bourse américaine (S&P 500)": 86,
+  "Bourse américaine (S&P 500)": 87,
   "Catastrophes naturelles (monde)": 0,
   "Climat : presse": 0,
   "Essence Portugal": 0,
-  "Indice de peur (VIX)": 86,
+  "Indice de peur (VIX)": 87,
   "Météo extrême Portugal": 0,
-  "Pétrole Brent (annonce l'essence)": 86,
-  "Stress du crédit (spreads obligataires)": 86,
+  "Pétrole Brent (annonce l'essence)": 87,
+  "Stress du crédit (spreads obligataires)": 87,
   "Économie : presse": 0
  },
  "vus": {
@@ -858,6 +858,7 @@
    "a:36466a8836698a10": "2026-12-04T15:03:21+00:00",
    "a:3749e2422eb7e6b7": "2026-12-02T04:40:50+00:00",
    "a:37f01935881da3e9": "2026-12-08T05:11:14+00:00",
+   "a:37fe42ae31f1aaeb": "2026-12-21T02:21:22+00:00",
    "a:38dfbd97522fa33a": "2026-11-26T02:57:04+00:00",
    "a:39ae6ecc25b2e72f": "2026-12-08T05:11:14+00:00",
    "a:3bc2a317d61ca42b": "2026-12-11T00:22:05+00:00",
@@ -924,6 +925,7 @@
    "a:5f8d1ba084172d93": "2026-11-23T14:54:35+00:00",
    "a:5fa880dd2ff259a7": "2026-11-28T17:00:32+00:00",
    "a:60519a1bc083cb20": "2026-12-18T00:48:28+00:00",
+   "a:6094939b2428df2d": "2026-12-21T02:21:22+00:00",
    "a:61bba61815e04582": "2026-11-28T17:00:32+00:00",
    "a:62863e3629b5cf16": "2026-12-08T05:11:14+00:00",
    "a:636dd20777d763fc": "2026-12-13T14:37:18+00:00",
