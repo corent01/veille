@@ -1,18 +1,18 @@
 {
- "dernier_battement": "2026-12-24T14:58:07+00:00",
+ "dernier_battement": "2026-12-31T15:30:08+00:00",
  "dernier_passage": "2026-12-31",
  "erreurs": {
-  "Alertes systémiques : presse": 0,
+  "Alertes systémiques : presse": 1,
   "Blague et anecdote du jour": 0,
-  "Bourse américaine (S&P 500)": 123,
+  "Bourse américaine (S&P 500)": 124,
   "Catastrophes naturelles (monde)": 0,
-  "Climat : presse": 0,
-  "Essence Portugal": 0,
-  "Indice de peur (VIX)": 123,
-  "Météo extrême Portugal": 0,
-  "Pétrole Brent (annonce l'essence)": 123,
-  "Stress du crédit (spreads obligataires)": 123,
-  "Économie : presse": 0
+  "Climat : presse": 1,
+  "Essence Portugal": 1,
+  "Indice de peur (VIX)": 124,
+  "Météo extrême Portugal": 1,
+  "Pétrole Brent (annonce l'essence)": 124,
+  "Stress du crédit (spreads obligataires)": 124,
+  "Économie : presse": 1
  },
  "vus": {
   "Alertes systémiques : presse": {
@@ -317,7 +317,8 @@
    "jour:2026-12-27": "2026-12-27T07:25:21+00:00",
    "jour:2026-12-28": "2026-12-28T09:59:13+00:00",
    "jour:2026-12-29": "2026-12-29T12:47:54+00:00",
-   "jour:2026-12-30": "2026-12-30T09:32:53+00:00"
+   "jour:2026-12-30": "2026-12-30T09:32:53+00:00",
+   "jour:2026-12-31": "2026-12-31T15:30:08+00:00"
   },
   "Bourse américaine (S&P 500)": {},
   "Catastrophes naturelles (monde)": {
